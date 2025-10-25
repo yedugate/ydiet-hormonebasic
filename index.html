@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Y-Diet: உங்கள் ஹார்மோன்களுக்கான எளிய வழிகாட்டி</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.7;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            font-size: 2em;
+            text-align: center;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+            font-size: 1.6em;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        p {
+            margin-bottom: 15px;
+            font-size: 1.05em;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .article-block {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        .article-block:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .solution-block {
+            background-color: #eaf5ff;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+        .solution-block ul {
+            margin-bottom: 0;
+            padding-left: 20px;
+        }
+        .solution-block p {
+            margin-bottom: 0;
+        }
+        .smart-swaps {
+            background-color: #f0f9f0;
+            border-left: 5px solid #2ecc71;
+            padding: 15px;
+            border-radius: 4px;
+        }
+        .smart-swaps ul {
+            list-style-type: '➡️';
+            padding-left: 25px;
+            margin-bottom: 0;
+        }
+
+        /* --- CAROUSEL STYLES START --- */
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            margin: 25px auto; /* Added space */
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .carousel-slide {
+            display: flex;
+            /* Width is set by JS (100% * number of images) */
+            transition: transform 0.5s ease-in-out;
+        }
+        .carousel-item {
+            /* Width is set by JS (100% / number of images) */
+            flex-shrink: 0;
+        }
+        .carousel-item img {
+            width: 100%;
+            display: block;
+        }
+        /* Carousel Navigation Buttons */
+        .carousel-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.4);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 10;
+            border-radius: 0 3px 3px 0;
+            user-select: none; /* Prevents text selection on double-click */
+        }
+        .carousel-btn:hover {
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        .carousel-btn.prev {
+            left: 0;
+            border-radius: 3px 0 0 3px;
+        }
+        .carousel-btn.next {
+            right: 0;
+        }
+        /* Carousel Navigation Dots */
+        .carousel-dots {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            z-index: 10;
+        }
+        .dot {
+            height: 10px;
+            width: 10px;
+            margin: 0 5px;
+            background-color: rgba(255, 255, 255, 0.5);
+            border-radius: 50%;
+            display: inline-block;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .dot.active {
+            background-color: #3498db; /* Match theme color */
+        }
+        /* --- CAROUSEL STYLES END --- */
+        
+        /* --- FOOTER STYLES --- */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.9em;
+            color: #777;
+            line-height: 1.6;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Y-Diet: உங்கள் ஹார்மோன்களுக்கான எளிய வழிகாட்டி</h1>
+        <p style="text-align: center; font-size: 1.1em; color: #555;">உங்கள் உடலின் செயல்பாடுகளைப் புரிந்துகொள்ள உதவும் எளிய, அறிவியல் பார்வை.</p>
+
+        <div class="carousel-container">
+            <div class="carousel-slide">
+                </div>
+            <button class="carousel-btn prev" aria-label="Previous slide">&lt;</button>
+            <button class="carousel-btn next" aria-label="Next slide">&gt;</button>
+            <div class="carousel-dots">
+                </div>
+        </div>
+        <section class="article-block">
+            <h2>பார்வை 1: உணவு என்பது வெறும் சக்தி (Calories) அல்ல - அது உங்கள் உடலுக்கு ஒரு செய்தி!</h2>
+            <p>நாம் சாப்பிடும் உணவை வெறும் எடைக் கணக்காகப் பார்க்கிறோம். ஆனால் Y-Diet இன் படி, உணவு என்பது உங்கள் உடலுக்கு நீங்கள் அனுப்பும் ஒரு "தகவல்" (Message).</p>
+            <p>நீங்கள் ஒரு மிட்டாயைச் சாப்பிடும்போது, உங்கள் உடலுக்கு "சர்க்கரை வந்துவிட்டது, சீக்கிரம் இதைக் கொழுப்பாகச் சேமி" என்ற செய்தியை அனுப்புகிறீர்கள்.</p>
+            <p>நீங்கள் ஒரு சுண்டல் சாப்பிடும்போது, "உடலைக் கட்டமைக்கத் தேவையான புரதம் வந்துவிட்டது, தசைகளை வலுப்படுத்து" என்ற செய்தியை அனுப்புகிறீர்கள்.</p>
+            <p>நாம் என்ன சாப்பிடுகிறோம், எப்போது சாப்பிடுகிறோம் என்பதைப் பொறுத்து, நமது உடல் மகிழ்ச்சியாகவோ, மன அழுத்தமாகவோ அல்லது சோர்வாகவோ உணர்கிறது. Y-Diet என்பது, உங்கள் உடலுக்குச் சரியான, மகிழ்ச்சியான செய்திகளை அனுப்பக் கற்றுக்கொடுக்கும் ஒரு வாழ்க்கை முறையாகும்.</p>
+        </section>
+
+        <section class="article-block">
+            <h2>பார்வை 2: உங்கள் "சர்க்கரை மேலாளர்" (இன்சுலின்) - இவரை நண்பராக்கிக் கொள்ளுங்கள்</h2>
+            <p>உங்கள் உடலில் இன்சுலின் என்று ஒரு "மேலாளர்" இருக்கிறார். இவரது வேலை, நீங்கள் சாப்பிடும் உணவில் உள்ள சர்க்கரையை (குளுக்கோஸ்) உங்கள் உடலின் செல்களுக்குள் அனுப்பி, உங்களுக்குச் சக்தி கொடுப்பதுதான்.</p>
+            <p><strong>பிரச்சனை:</strong> நீங்கள் ஒரே நேரத்தில் நிறைய வெள்ளை சாதம், மைதா அல்லது சர்க்கரை சாப்பிடும்போது, இரத்தத்தில் சர்க்கரை வெள்ளம் போல் பாயும். இதைச் சமாளிக்க, இன்சுலின் மேலாளர் அதிகமாகச் சுரக்க வேண்டியிருக்கும். இவரால் கையாள முடியாத அதிகப்படியான சர்க்கரையை, அவர் "கொழுப்பு கிடங்கில்" சேமித்துவிடுவார். இதுவே தொப்பை மற்றும் உடல் பருமனுக்குக் காரணம்.</p>
+            
+            <div class="solution-block">
+                <strong>Y-Diet தீர்வு:</strong>
+                <ul>
+                    <li><strong>தட்டைப் பிரிக்கவும்:</strong> உங்கள் தட்டில் பாதி காய்கறிகள், கால் பங்கு புரதம் (பருப்பு, முட்டை), கால் பங்கு மட்டும் நல்ல தானியம் (சிறுதானியம், கைக்குத்தல் அரிசி) எனப் பிரித்துச் சாப்பிடுங்கள். இது சர்க்கரை வெள்ளத்தைத் தடுத்து, மெதுவாக ஆற்று நீர் போல வர வைக்கும்.</li>
+                    <li><strong>சாப்பிட்ட பின் நடங்கள்:</strong> மதிய உணவுக்குப் பின் 10 நிமிடம் நடப்பது, இன்சுலின் உதவியின்றியே தசை செல்கள் சர்க்கரையை உறிஞ்சிக்கொள்ள உதவும்.</li>
+                    <li><strong>வெந்தயம்:</strong> உங்கள் உணவில் வெந்தயம் சேர்ப்பது இந்த மேலாளரின் வேலையை எளிதாக்கும்.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="article-block">
+            <h2>பார்வை 3: உங்கள் "பசி சுவிட்ச்" (கிரெலின் & லெப்டின்) - எப்போது ON/OFF செய்வது?</h2>
+            <p>நம்மிடம் இரண்டு முக்கியமான சுவிட்சுகள் உள்ளன:</p>
+            <ul>
+                <li><strong>கிரெலின் (Ghrelin):</strong> இது "பசி சுவிட்ச்" (ON). உங்கள் வயிறு காலியாகும்போது, இது மூளைக்குச் சென்று, "சாப்பிடு, பசிக்கிறது!" என்று சொல்லும்.</li>
+                <li><strong>லெப்டின் (Leptin):</strong> இது "நிறைவு சுவிட்ச்" (OFF). உங்கள் வயிறு நிறைந்ததும், இது மூளைக்குச் சென்று, "போதும், நிறுத்து!" என்று சொல்லும்.</li>
+            </ul>
+            <p><strong>பிரச்சனை:</strong> நாம் சரியாகத் தூங்காதபோதும், நேரம் தவறிச் சாப்பிடும்போதும், இந்த இரண்டு சுவிட்சுகளும் குழம்பிவிடும். பசிக்காவிட்டாலும் பசி சுவிட்ச் ON இல் இருக்கும், வயிறு நிறைந்தாலும் நிறைவு சுவிட்ச் OFF ஆகாது. இதனால் நாம் அதிகமாகச் சாப்பிடுகிறோம்.</p>
+            
+            <div class="solution-block">
+                <strong>Y-Diet தீர்வு:</strong>
+                <ul>
+                    <li><strong>காலை உணவைச் சமநிலைப்படுத்துதல்:</strong>  காலையில் கஞ்சி குடிப்பது ஒரு சிறந்த பாரம்பரியப் பழக்கம். அந்தக் கஞ்சியைப் புரதத்துடன் சமநிலைப்படுத்துவது "பசி சுவிட்சை" சரியாகச் சரிசெய்யும். உதாரணமாக, கம்பு, கேழ்வரகு போன்ற சிறுதானியக் கஞ்சியுடன், வேகவைத்த பயறு, சுண்டல், முட்டை அல்லது பனீர் போன்ற புரத உணவைச் சேர்த்துச் சாப்பிடுங்கள். இந்த மூன்றும் (Quality, Quantity and Timing) சரியாக இணையும்போது, உங்கள் "பசி சுவிட்ச்" நாள் முழுவதும் சரியாகச் சரிசெய்யப்படுகிறது. இது தேவையற்ற பசியைக் குறைக்கிறது மற்றும் மதியம் வரை நீடித்த ஆற்றலை வழங்குகிறது..</li>
+                    <li><strong>சீக்கிரமான இரவு உணவு:</strong> இரவு 7:30 மணிக்குள் இலகுவாகச் சாப்பிட்டு முடித்துவிடுங்கள். இது "நிறைவு சுவிட்ச்" தன்னைத்தானே சரிசெய்துகொள்ள (reset) உதவும்.</li>
+                    <li><strong>சரியான நேரம்:</strong> தினமும் ஒரே நேரத்தில் சாப்பிடுவது இந்த சுவிட்சுகளை குழப்பமில்லாமல் இயங்க வைக்கும்.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="article-block">
+            <h2>பார்வை 4: உங்கள் குடல் உங்கள் மூளையுடன் பேசுகிறது - வயிறு நிறைந்த உணர்வை எப்படிப் பெறுவது?</h2>
+            <p>உங்கள் குடல் வெறும் செரிமான பை அல்ல. அது ஒரு "இரண்டாவது மூளை". நீங்கள் எப்படி உணர்கிறீர்கள் என்பதை அது தீர்மானிக்கிறது.</p>
+            <p><strong>அறிவியல்:</strong> நீங்கள் நார்ச்சத்து (காய்கறிகள், சிறுதானியங்கள்) மற்றும் புளித்த உணவுகளை (தயிர், இட்லி மா, நீராகாரம்) சாப்பிடும்போது, உங்கள் குடலில் உள்ள கோடிக்கணக்கான நல்ல பாக்டீரியாக்கள் மகிழ்ச்சியடைகின்றன.</p>
+            <p>அவை மகிழ்ச்சியாக இருக்கும்போது, உங்கள் மூளைக்கு "நாங்கள் திருப்தியாக இருக்கிறோம்" என்று சில ஹார்மோன்கள் மூலம் செய்தி அனுப்பும். இந்தச் செய்தி கிடைத்ததும், உங்கள் மூளை "போதும், வயிறு நிறைந்துவிட்டது" என்ற உணர்வைத் தரும்.</p>
+
+            <div class="solution-block">
+                <strong>Y-Diet தீர்வு:</strong>
+                <p>தினமும் உங்கள் உணவில் தயிர், மோர் அல்லது இட்லி போன்ற புளித்த உணவுகளையும், நிறைய காய்கறிகளையும் சேர்த்துக்கொள்ளுங்கள். இது உங்கள் குடல் பாக்டீரியாக்களை மகிழ்ச்சியாக வைத்திருக்கும், இதனால் நீங்கள் குறைவாகச் சாப்பிட்டாலும் நிறைவாக உணர்வீர்கள்.</p>
+            </div>
+        </section>
+
+        <section class="article-block">
+            <h2>பார்வை 5: மன அழுத்தத்தைக் குறைத்து, நன்றாகத் தூங்க உதவும் உணவுகள்</h2>
+            <p>உங்கள் தூக்கத்திற்கும் மன அழுத்தத்திற்கும் இரண்டு முக்கிய ஹார்மோன்கள் உள்ளன:</p>
+            <ul>
+                <li><strong>கார்டிசோல் (Cortisol):</strong> "மன அழுத்த ஹார்மோன்". நீங்கள் டென்ஷனாகும்போது இது அதிகமாகச் சுரக்கும். இது அதிகமாக இருந்தால், உங்கள் பசியைத் தூண்டும் (குறிப்பாக இனிப்புகள் மீது) மற்றும் வயிற்றைச் சுற்றி கொழுப்பைச் சேமிக்கும்.</li>
+                <li><strong>மெலடோனின் (Melatonin):</strong> இது "தூக்க ஹார்மோன்". இரவு இருட்டியதும் இது சுரக்கத் தொடங்கும், இதுவே உங்களைத் தூங்க வைக்கிறது.</li>
+            </ul>
+            <p><strong>பிரச்சனை:</strong> நாள்பட்ட மன அழுத்தம் கார்டிசோலை எப்போதும் உயர்வாக வைத்திருக்கும். இரவு தாமதமாகச் சாப்பிடுவது, மெலடோனின் சுரப்பதைத் தடுக்கும், இதனால் தூக்கம் வராது.</p>
+            
+            <div class="solution-block">
+                <strong>Y-Diet தீர்வு:</strong>
+                <ul>
+                    <li><strong>காலை சூரிய ஒளி:</strong> காலையில் எழுந்ததும் 5-10 நிமிடங்கள் சூரிய ஒளியில் நிற்பது, மன அழுத்த ஹார்மோனைக் குறைத்து, தூக்க ஹார்மோனைச் சரியான நேரத்தில் சுரக்க வைக்கும்.</li>
+                    <li><strong>சீக்கிரமான இரவு உணவு:</strong> தூங்குவதற்கு 3 மணி நேரத்திற்கு முன் சாப்பிடுவதை நிறுத்திவிடுங்கள். இது உங்கள் தூக்க ஹார்மோன் சரியாக வேலை செய்ய உதவும்.</li>
+                    <li><strong>மஞ்சள்:</strong> உணவில் மஞ்சள் சேர்ப்பது மன அழுத்த ஹார்மோனால் ஏற்படும் பாதிப்புகளைக் குறைக்க உதவும்.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="article-block">
+            <h2>பார்வை 6: உங்கள் ஆரோக்கியத்தை மாற்றும் எளிய உணவு மாற்றங்கள் (Smart Swaps)</h2>
+            <p>பெரிய மாற்றங்கள் தேவையில்லை. இந்தச் சிறிய மாற்றங்கள் உங்கள் ஹார்மோன்களைச் சமநிலைப்படுத்தும்:</p>
+            
+            <div class="smart-swaps">
+                <ul>
+                    <li><strong>வெள்ளை அரிசிக்கு பதிலாக:</strong> கைக்குத்தல் அரிசி அல்லது சாமை சாதம்.</li>
+                    <li><strong>மைதா பிஸ்கட்டிற்கு பதிலாக:</strong> வறுத்த கொண்டைக்கடலை அல்லது வேர்க்கடலை.</li>
+                    <li><strong>சர்க்கரை போட்ட டீக்கு பதிலாக:</strong> மசாலா டீ (சர்க்கரை இல்லாமல் அல்லது மிகக் குறைவாக).</li>
+                    <li><strong>வழக்கமான (Conventional) ஸ்வீட்ஸ்க்கு பதிலாக:</strong> பேரீச்சம்பழம் மற்றும் நட்ஸ் கலந்த லட்டு (அளவில் சிறியது).</li>
+                    <li><strong>இரவு நூடுல்ஸுக்கு பதிலாக:</strong> சூடான காய்கறி ரசம் அல்லது சூப்.</li>
+                    <li><strong>சிப்ஸ்க்கு பதிலாக:</strong> கறிவேப்பிலை தாளித்த பொரி (அல்லது மசாலா பொரி).</li>
+                </ul>
+            </div>
+            
+            <p style="margin-top: 15px;">இந்த எளிய மாற்றங்கள் மூலம், உங்கள் உணவின் தரம், அளவு, மற்றும் நேரம் ஆகிய மூன்றையும் சரிசெய்து, உங்கள் ஹார்மோன்களுடன் இணக்கமாக வாழ்வதே Y-Diet இன் நோக்கமாகும்.</p>
+        </section>
+
+    </div> <footer>
+        இங்கு பகிரப்படுபவை பொதுக் கல்விக்கான வழிகாட்டுதல்கள். Y2Z Systems விரைவில் ஒவ்வொருவருக்கும் தனிப்பயனாக்கப்பட்ட வாழ்க்கை முறை மற்றும் உணவுப் பழக்கங்களை (Personalized Lifestyle and Diet Pattern) வழங்க உள்ளது.
+        <br>
+        இது ஒரு தனிமனித, சமூக, தொழில்முறை மற்றும் ஆன்மிக மேம்பாட்டை ஒருங்கிணைந்த சுய-கற்றல் அமைப்பு (Self-Learning Integrated System).
+        <br>
+        © 2025 Y2Z Life Systems
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slide = document.querySelector('.carousel-slide');
+            const dotsContainer = document.querySelector('.carousel-dots');
+            const prevBtn = document.querySelector('.carousel-btn.prev');
+            const nextBtn = document.querySelector('.carousel-btn.next');
+            
+            const numImages = 10;
+            let currentIndex = 0;
+            let intervalId = null;
+
+            // 1. Create slides and dots
+            for (let i = 1; i <= numImages; i++) {
+                // Create Slide Item
+                const item = document.createElement('div');
+                item.className = 'carousel-item';
+                item.innerHTML = `<img src="${i}.jpeg" alt="Y-Diet Banner ${i}">`;
+                slide.appendChild(item);
+
+                // Create Dot
+                const dot = document.createElement('span');
+                dot.className = 'dot';
+                dot.dataset.index = i - 1;
+                dotsContainer.appendChild(dot);
+            }
+
+            // After creating, select them
+            const items = document.querySelectorAll('.carousel-item');
+            const dots = document.querySelectorAll('.dot');
+            const itemWidthPercentage = 100 / numImages;
+
+            // 2. Set dynamic widths
+            slide.style.width = `${100 * numImages}%`; // Make slide container wide
+            items.forEach(item => {
+                item.style.width = `${itemWidthPercentage}%`; // Each item takes its share
+            });
+
+            // 3. Core function to show a slide
+            function showSlide(index) {
+                // Loop back
+                if (index >= numImages) {
+                    currentIndex = 0;
+                } else if (index < 0) {
+                    currentIndex = numImages - 1;
+                } else {
+                    currentIndex = index;
+                }
+
+                // Move the slide
+                slide.style.transform = `translateX(-${currentIndex * itemWidthPercentage}%)`;
+
+                // Update active dot
+                dots.forEach(dot => dot.classList.remove('active'));
+                dots[currentIndex].classList.add('active');
+            }
+
+            // 4. Start Autoplay
+            function startAutoplay() {
+                stopAutoplay(); // Clear existing interval
+                intervalId = setInterval(() => {
+                    showSlide(currentIndex + 1);
+                }, 5000); // Change slide every 5 seconds
+            }
+
+            // 5. Stop Autoplay
+            function stopAutoplay() {
+                clearInterval(intervalId);
+            }
+
+            // 6. Event Listeners
+            nextBtn.addEventListener('click', () => {
+                showSlide(currentIndex + 1);
+                startAutoplay(); // Reset autoplay timer on manual click
+            });
+
+            prevBtn.addEventListener('click', () => {
+                showSlide(currentIndex - 1);
+                startAutoplay(); // Reset autoplay timer
+            });
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', (e) => {
+                    const index = parseInt(e.target.dataset.index);
+                    showSlide(index);
+                    startAutoplay(); // Reset autoplay timer
+                });
+            });
+
+            // Stop autoplay when mouse is over the carousel
+            document.querySelector('.carousel-container').addEventListener('mouseenter', stopAutoplay);
+            document.querySelector('.carousel-container').addEventListener('mouseleave', startAutoplay);
+
+            // 7. Initialize
+            showSlide(0);
+            startAutoplay();
+        });
+    </script>
+
+</body>
+</html>
